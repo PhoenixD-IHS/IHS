@@ -16,7 +16,7 @@ services:
         aliases:
           - db
   zope:
-    image: svenkleinert/pxd-ihs-zope:14.0.5
+    image: svenkleinert/pxd-ihs-zope:14.0.6
     restart: always
     ports:
       - 127.0.0.1:8080:8080
