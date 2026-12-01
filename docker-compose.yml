@@ -54,7 +54,7 @@ services:
         aliases:
           - phpmyadmin
   web:
-    image: svenkleinert/pxd-ihs-nginx:1.31.2
+    image: svenkleinert/pxd-ihs-nginx:1.31.10
     container_name: ihs-web
     restart: always
     ports:
